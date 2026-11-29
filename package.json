@@ -1,0 +1,7 @@
+{
+  "name": "aquamind-reel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "generate": "node generate_clips.mjs", "dry-run": "node generate_clips.mjs --dry-run" }
+}

@@ -1,0 +1,23 @@
+{
+  "style": "Photorealistic cinematic documentary footage shot on ARRI Alexa with anamorphic lenses, natural Tunisian light, warm desaturated film grade, real camera motion, 35mm film grain, vertical 9:16 composition, no text, no logos, no watermarks.",
+  "ratio": "720:1280",
+  "model": "gen4.5",
+  "shots": [
+    { "id": "s1_reservoir", "scene": 1, "duration": 7,
+      "prompt": "Slow cinematic aerial drone shot flying forward over a nearly empty reservoir in inland Tunisia: cracked pale mud, a thin shrinking pool of turquoise water, white low-water marks on a concrete dam wall, dry rocky hills, hazy midday sun." },
+    { "id": "s2_flood", "scene": 2, "duration": 7,
+      "prompt": "Low tracking shot following water pouring from an earthen irrigation channel and spreading unevenly across a flat Tunisian farm field, pooling in some rows while neighbouring rows stay dry, olive trees in the background, harsh bright sun, dust and reflections on the water." },
+    { "id": "s3a_leak", "scene": 3, "duration": 4,
+      "prompt": "Close-up of an old cracked black plastic irrigation pipe spraying thin jets of water onto dusty orange ground, a muddy runoff stream draining away between crop rows, hot sun, handheld documentary camera." },
+    { "id": "s3b_evaporation", "scene": 3, "duration": 3,
+      "prompt": "Macro slow-motion shot of water drops hitting hot dry cracked earth and vanishing, heat shimmer and faint vapour rising from wet soil under a blazing sun, shallow depth of field." },
+    { "id": "s4_farmer", "scene": 4, "duration": 7,
+      "prompt": "Medium documentary shot of a weathered Tunisian farmer in his fifties, sun-faded blue work shirt and straw hat, crouching in a dry field, crumbling soil between his fingers, then looking up at slightly wilting crops with a worried expression, golden-hour backlight, subtle handheld movement." },
+    { "id": "s5a_sensor", "scene": 5, "duration": 3,
+      "prompt": "Macro shot of a small modern soil-moisture sensor probe pushed into dark healthy moist soil, a tiny green status light blinking, young green plants softly blurred behind, soft morning light, slow push-in." },
+    { "id": "s5b_drip", "scene": 5, "duration": 2,
+      "prompt": "Close-up of a drip irrigation line delivering slow steady drops of water to the base of a vibrant green plant in a Tunisian field, rows of drip lines stretching into the distance, soft morning light." },
+    { "id": "s5c_dashboard", "scene": 5, "duration": 2,
+      "prompt": "Medium shot of a weathered Tunisian farmer in his fifties, sun-faded blue work shirt and straw hat, standing in a green irrigated field calmly checking a tablet whose screen shows a glowing blue abstract dashboard with soft graphs, screen light on his face, golden hour." }
+  ]
+}
